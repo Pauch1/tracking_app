@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">Tracking App</string>
+    
+    <!-- Navigation -->
+    <string name="nav_capture">Capture</string>
+    <string name="nav_upload">Upload</string>
+    <string name="nav_timeline">Timeline</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Camera -->
+    <string name="camera_photo">Photo</string>
+    <string name="camera_video">Video</string>
+    <string name="camera_switch">Switch Camera</string>
+    <string name="camera_flash">Flash</string>
+    <string name="camera_capture">Capture</string>
+    <string name="camera_record_start">Start Recording</string>
+    <string name="camera_record_stop">Stop Recording</string>
+    
+    <!-- Upload -->
+    <string name="upload_from_gallery">From Gallery</string>
+    <string name="upload_from_files">From Files</string>
+    <string name="upload_queue">Upload Queue</string>
+    <string name="upload_pause">Pause</string>
+    <string name="upload_resume">Resume</string>
+    <string name="upload_retry">Retry</string>
+    <string name="upload_cancel">Cancel</string>
+    
+    <!-- Sync Status -->
+    <string name="sync_local_only">Local Only</string>
+    <string name="sync_uploading">Uploading…</string>
+    <string name="sync_synced">Synced</string>
+    <string name="sync_failed">Sync Failed</string>
+    
+    <!-- Timeline -->
+    <string name="timeline_today">Today</string>
+    <string name="timeline_yesterday">Yesterday</string>
+    <string name="timeline_this_week">This Week</string>
+    <string name="timeline_this_month">This Month</string>
+    <string name="timeline_empty">No media yet. Capture your first moment!</string>
+    
+    <!-- Calendar -->
+    <string name="calendar_no_media">No media on this day</string>
+    
+    <!-- Profile -->
+    <string name="profile_sign_in">Sign in with Google</string>
+    <string name="profile_sign_out">Sign Out</string>
+    <string name="profile_storage">Storage</string>
+    <string name="profile_local_media">Local Media</string>
+    <string name="profile_cloud_media">Cloud Media</string>
+    <string name="profile_settings">Settings</string>
+    
+    <!-- Settings -->
+    <string name="settings_sync">Sync Settings</string>
+    <string name="settings_wifi_only">Upload on Wi-Fi Only</string>
+    <string name="settings_auto_sync">Auto Sync</string>
+    <string name="settings_location">Include Location</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_app_lock">App Lock</string>
+    <string name="settings_biometric">Use Biometric</string>
+    <string name="settings_reminders">Smart Reminders</string>
+    <string name="settings_daily_reminder">Daily Capture Reminder</string>
+    <string name="settings_memory_reminder">On This Day Memories</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_title">Camera Permission</string>
+    <string name="permission_camera_message">Camera access is needed to capture photos and videos.</string>
+    <string name="permission_storage_title">Storage Permission</string>
+    <string name="permission_storage_message">Storage access is needed to save and upload your media.</string>
+    <string name="permission_location_title">Location Permission</string>
+    <string name="permission_location_message">Location access helps tag where your memories were captured.</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_deny">Not Now</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_upload">Media Upload</string>
+    <string name="notification_channel_reminder">Smart Reminders</string>
+    <string name="notification_uploading">Uploading media…</string>
+    <string name="notification_upload_complete">Upload complete</string>
+    <string name="notification_upload_failed">Upload failed. Tap to retry.</string>
+    
+    <!-- Reminders -->
+    <string name="reminder_daily_title">📸 Document your day!</string>
+    <string name="reminder_daily_message">Capture a moment before the day ends.</string>
+    <string name="reminder_memory_title">🗓️ On this day</string>
+    <string name="reminder_memory_message">%d year(s) ago, you captured %d memories.</string>
+    <string name="reminder_streak_title">🔥 %d-day streak!</string>
+    <string name="reminder_streak_message">Keep documenting your journey.</string>
+    
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection.</string>
+    <string name="error_sign_in">Sign in failed. Please try again.</string>
+    <string name="error_upload">Upload failed. Will retry automatically.</string>
+    
+    <!-- Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_retry">Retry</string>
+</resources>
